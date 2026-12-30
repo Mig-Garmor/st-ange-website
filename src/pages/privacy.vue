@@ -22,7 +22,7 @@ usePageSeo({
         <div class="privacy-hero-inner">
           <h1>Privacy</h1>
           <p>A plain-language look at what we keep when you contact us through this website.</p>
-          <p class="privacy-updated">Last updated November 5, 2026</p>
+          <p class="privacy-updated">Last updated December 30, 2026</p>
         </div>
       </header>
 
@@ -69,6 +69,16 @@ usePageSeo({
         </section>
 
         <section>
+          <h2>Clicks on our services</h2>
+          <p>
+            We count clicks on the links to our services, to see which ones people look for. We save which
+            service was clicked, the page it was on and the time, with a random number that lasts until you
+            close the tab. This uses no cookies, and we do not save your name, contact details or IP address
+            with it. If your browser sends the Global Privacy Control signal, we do not count your clicks.
+          </p>
+        </section>
+
+        <section>
           <h2>Calls and texts</h2>
           <p>
             If you send a request and tick the box, we may call or text you about that request. Reply STOP to
@@ -83,6 +93,10 @@ usePageSeo({
             <li>Vercel, which hosts the website</li>
             <li>Neon, our database, in the United States</li>
             <li>Brevo, which sends your request to the shop by email</li>
+            <li>
+              Our web developer, who runs a private dashboard for us. It keeps a copy of your request and the click
+              counts, and is also hosted by Vercel and Neon
+            </li>
             <li>OpenRouter and the AI provider it routes the chat to</li>
             <li>Cloudflare Turnstile, which checks that a chat is from a person and not a bot</li>
           </ul>
@@ -94,6 +108,7 @@ usePageSeo({
           <ul>
             <li>Chat conversations: {{ retention.chatMonths }} months after your last message</li>
             <li>Requests and your contact details: {{ retention.leadYears }} years</li>
+            <li>Clicks on our services: {{ retention.clickMonths }} months</li>
             <li>The scrambled IP address: {{ retention.ipHashDays }} days</li>
           </ul>
         </section>
