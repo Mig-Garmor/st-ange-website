@@ -93,6 +93,10 @@ usePageSeo({
             <li>Vercel, which hosts the website</li>
             <li>Neon, our database, in the United States</li>
             <li>Brevo, which sends your request to the shop by email</li>
+            <li>
+              Our web developer, who runs a private dashboard for us. It keeps a copy of your request and the click
+              counts, and is also hosted by Vercel and Neon
+            </li>
             <li>OpenRouter and the AI provider it routes the chat to</li>
             <li>Cloudflare Turnstile, which checks that a chat is from a person and not a bot</li>
           </ul>
