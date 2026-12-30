@@ -9,7 +9,8 @@ export const business = {
   },
   localAreaCodes: ["281", "832", "346", "713"],
   // How long we keep data; the privacy page states these and the nightly job enforces them.
-  retention: { ipHashDays: 7, chatMonths: 18, leadYears: 3 },
+  // clickMonths is enforced by Website Hub instead: keep it equal to this site's retention.eventMonths there.
+  retention: { ipHashDays: 7, chatMonths: 18, leadYears: 3, clickMonths: 24 },
   // Shown on the chat request form's tick box and stored word for word with each request as proof of consent.
   callbackConsent:
     "My phone number and email are correct, and St Ange Auto Service may call or text me about this request. Reply STOP to stop texts.",

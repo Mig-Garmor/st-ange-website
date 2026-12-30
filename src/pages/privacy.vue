@@ -22,7 +22,7 @@ usePageSeo({
         <div class="privacy-hero-inner">
           <h1>Privacy</h1>
           <p>A plain-language look at what we keep when you contact us through this website.</p>
-          <p class="privacy-updated">Last updated November 5, 2026</p>
+          <p class="privacy-updated">Last updated December 30, 2026</p>
         </div>
       </header>
 
@@ -69,6 +69,16 @@ usePageSeo({
         </section>
 
         <section>
+          <h2>Clicks on our services</h2>
+          <p>
+            We count clicks on the links to our services, to see which ones people look for. We save which
+            service was clicked, the page it was on and the time, with a random number that lasts until you
+            close the tab. This uses no cookies, and we do not save your name, contact details or IP address
+            with it. If your browser sends the Global Privacy Control signal, we do not count your clicks.
+          </p>
+        </section>
+
+        <section>
           <h2>Calls and texts</h2>
           <p>
             If you send a request and tick the box, we may call or text you about that request. Reply STOP to
@@ -94,6 +104,7 @@ usePageSeo({
           <ul>
             <li>Chat conversations: {{ retention.chatMonths }} months after your last message</li>
             <li>Requests and your contact details: {{ retention.leadYears }} years</li>
+            <li>Clicks on our services: {{ retention.clickMonths }} months</li>
             <li>The scrambled IP address: {{ retention.ipHashDays }} days</li>
           </ul>
         </section>
